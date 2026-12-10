@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak Jual</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="img/logounj.png" alt="Logo Jual Beli" width="50">
+        <nav>
+            <a href="desweb.html">Beranda</a>
+            <a href="katalog.html">Katalog</a>
+            <a href="kontak.html">Kontak</a>
+            <a href="#Tentang Kami">About Us</a>
+        </nav>
+    </header>
+    
+    <main>
+        <form>
+            <h1>Form Pengaduan</h1>
+            <form action="submit.html" method="post">
+                <label for="nama">Nama:</label>
+                <input type="text" id="nama" name="nama" required><br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="pesan">Pesan:</label>
+                <textarea id="pesan" name="pesan" rows="4" required></textarea><br><br>
+
+            <fieldset>
+                <legend>Pilihan Produk yang bermasalah</legend>
+
+                <input type="checkbox" id="laptop" name="produk" value="Laptop">
+                <label for="laptop">Laptop</label><br>
+
+                <input type="checkbox" id="wifi" name="produk" value="Wifi">
+                <label for="wifi">Wifi</label><br>
+
+                <input type="checkbox" id="router" name="produk" value="Router">
+                <label for="router">Router</label><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Pilihan Produk yang bermasalah</legend>
+
+                <input type="radio" id="radio-laptop" name="produk_radio" value="laptop" required>
+                <label for="radio-laptop">Laptop</label><br>
+
+                <input type="radio" id="radio-wifi" name="produk_radio" value="wifi">
+                <label for="radio-wifi">Wifi</label><br>
+
+                <input type="radio" id="radio-router" name="produk_radio" value="router">
+                <label for="radio-router">Router</label><br>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Pilihan Produk yang bermasalah</legend>
+
+                <select name="produk" id="produk" required>
+                    <option value="">Pilih Produk</option>
+                    <option value="laptop">Laptop</option>
+                    <option value="wifi">Wifi</option>
+                    <option value="router">Router</option>
+                </select>
+            </fieldset>
+
+            <br>
+
+            <input type="submit" value="Kirim">
+
+        </form>
+        </section>
+
+        <section id="Tentang Kami">
+            <h1>Kontak Kami</h1>
+            <p>Anda dapat menghubungi kami melalui informasi dibawah ini</p>
+            <p>Email: info@jualbeli.com</p>
+            <p>Telepon: +62 123 456 789</p>
+            <p>Alamat: Ruko Mangga Dua Square Blok A. 8, Kec. Pademangan, Jkt Utara, Daerah Khusus Ibukota Jakarta 14420</p>
+        </section>
+    </main>
+
+    <footer>
+        <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7933.910676900747!2d106.82242597770995!3d-6.136703099999976!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f54edf2c0e4d%3A0x57f3ee0cbd5f9d8!2sRuko%20Mangga%20Dua%20Square%20Blok%20C!5e0!3m2!1sid!2sid!4v1796093875220!5m2!1sid!2sid" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
+    
+    </iframe>
+        <p>&copy; 2023 Jual Beli Online. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
